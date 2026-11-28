@@ -2319,3 +2319,4 @@
 2026-11-28T16:48:47Z | stacks_tip=9603230 | btc_anchor=977953 | status=active
 2026-11-28T18:23:08Z | stacks_tip=9603808 | btc_anchor=977968 | status=active
 2026-11-28T19:15:55Z | stacks_tip=9604180 | btc_anchor=977971 | status=active
+2026-11-28T21:46:56Z | stacks_tip=9605160 | btc_anchor=977989 | status=active
