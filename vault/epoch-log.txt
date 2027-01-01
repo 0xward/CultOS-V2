@@ -2782,3 +2782,4 @@
 2027-01-01T06:30:01Z | stacks_tip=9876596 | btc_anchor=982588 | status=active
 2027-01-01T08:26:22Z | stacks_tip=9877155 | btc_anchor=982595 | status=active
 2027-01-01T10:12:56Z | stacks_tip=9877715 | btc_anchor=982608 | status=active
+2027-01-01T10:54:45Z | stacks_tip=9877951 | btc_anchor=982611 | status=active
